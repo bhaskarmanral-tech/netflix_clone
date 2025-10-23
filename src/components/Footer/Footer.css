@@ -1,0 +1,26 @@
+.footer_icon{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer_icon img{
+    width: 40px;
+    margin:25px 20px 40px 0px;
+    padding-right: 10px;
+}
+
+.footer ul{
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    margin-left: 300px;
+    margin-right: 300px;
+    margin-bottom: 55px;
+    margin-top: 20px;
+    list-style-type: none;
+}
+
+.footer p{
+    text-align: center;
+    margin-bottom: 20px;
+}

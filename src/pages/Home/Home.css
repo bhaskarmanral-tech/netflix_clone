@@ -1,0 +1,102 @@
+.hero {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.hero_banner {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to right, rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.4), transparent 70%);
+  z-index: 1;
+}
+
+.hero_caption {
+  position: absolute;
+  bottom: 100px; 
+  left: 80px;    
+  z-index: 2;    
+  color: #fff;
+  max-width: 600px;
+}
+
+.hero_title {
+  width: 40%;
+  min-width: 250px;
+  margin-bottom: 20px;
+}
+
+.hero_caption p {
+  font-size: 1.1rem;
+  line-height: 1.5;
+  opacity: 0.85;
+  max-width: 80%;
+}
+
+.hero_btns{
+    position: absolute;
+    display: flex;
+    gap: 10px;
+}
+
+.btn{
+  height: 33px;
+  width: 60px;
+  border:none;
+  border-radius: 4px;
+}
+
+.hero_btns {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.hero_btns button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 10px 25px;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.hero_btns button:first-child {
+  background-color: #fff;
+  color: #000;
+}
+
+.hero_btns button:first-child:hover {
+  background-color: #ffffffbf; 
+}
+
+.hero_btns button:nth-child(2) {
+  background-color: #6d6d6e66; 
+  color: #fff;
+}
+
+.hero_btns button:nth-child(2):hover {
+  background-color: #6d6d6e99; 
+}
+
+.hero_btns .btn {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+
